@@ -1,0 +1,21 @@
+{
+  "type": "preload-native",
+  "name": "自动补货",
+  "author": "Jeno081209",
+  "description": "手上物品用完自动补货（同款/同类）；副手优先列表（按分支提供的版本而定）。支持 1.26.62 / 1.26.66 / 1.26.70。",
+  "version": "3.13.0",
+  "entry": "libautorestock.so",
+  "minecraft_versions": [
+    "1.26.70.*",
+    "26.70.*",
+    "1.26.66.*",
+    "26.66.*",
+    "1.26.62.*",
+    "26.62.*",
+    "1.26.6*",
+    "26.6*"
+  ],
+  "overwrite_files": [],
+  "overwrite_folders": [],
+  "icon": "icon.png"
+}
